@@ -1,0 +1,1 @@
+Notes about the MVP based on the project proposal
